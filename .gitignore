@@ -1,0 +1,13 @@
+# Godot-specific ignores
+.godot/
+*.translation
+*.import
+
+# Mono/C# specific ignores (if applicable)
+.mono/
+[Bb]in/
+[Oo]bj/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
