@@ -8,7 +8,7 @@ Interactive game engine and creative coding laboratory developed as part of **Cr
 
 ---
 
-## 🎮 Overview
+## Overview
 
 This repository explores interactive mechanics, procedural visual generation, and sound synthesis in the **Godot 4** game engine using **GDScript**:
 * **2D/3D Interactive Visual Systems**: Real-time rendering and geometry generation using `_draw()` primitives.
@@ -18,14 +18,15 @@ This repository explores interactive mechanics, procedural visual generation, an
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## Tech Stack & Tools
+
 * **Engine**: Godot Engine 4.x
 * **Language**: GDScript
 * **Paradigm**: Scene-tree hierarchy, node-based component composition, and event handling
 
 ---
 
-## 🚀 How to Run Locally
+## How to Run Locally
 
 1. **Prerequisites**: Download and install [Godot Engine 4.x](https://godotengine.org/download).
 2. **Clone the repository**:
@@ -41,7 +42,8 @@ This repository explores interactive mechanics, procedural visual generation, an
 
 ---
 
-## 👩‍💻 Author
+## Author
+
 **Winnie Tan**  
 BSc in Data Science and Artificial Intelligence — Technological University Dublin  
 * [LinkedIn](https://www.linkedin.com/in/winnie-tan-3413183a6) · [GitHub Profile](https://github.com/winnieee-tan)
